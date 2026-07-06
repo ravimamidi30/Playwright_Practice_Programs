@@ -1,0 +1,12 @@
+{
+  "username":"admin@admin.com",
+  "password":"admin123",
+  "name":"ravi",
+  "Interests":["Cypress","Java","API"],
+  "geneder":"male",
+ "address": {
+             "Area":"HSR",
+             "city":"Bangaloare",
+             "pincode":556689
+ }
+}
